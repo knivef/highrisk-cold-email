@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reply-fees-speed-kyc
+expected_outcome: |
+  The reply type, then a short paste-ready reply from Raj that acknowledges her questions, states no fee, payout speed or KYC position, says these are confirmed on a short call, offers a booking link, uses only facts Marta gave, and a note to Raj on what to prepare or confirm.

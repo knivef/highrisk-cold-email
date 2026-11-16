@@ -1,0 +1,8 @@
+I can go through {{company_name}}'s challenge checkout the way a new trader would, from choosing an account size to the payment step, and send you a short note on where I'd expect people to drop off.
+
+No call needed. AltPay collects trader payments by card and bank transfer, so the payment step is the part I look at hardest.
+
+Want me to do that?
+
+{{rep_first_name}}
+Reply "stop" and you won't hear from me again.

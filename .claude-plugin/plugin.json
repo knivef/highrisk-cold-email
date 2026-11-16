@@ -1,0 +1,17 @@
+{
+  "name": "highrisk-cold-email",
+  "version": "1.0.0",
+  "description": "Cold email desk for the sales team: writes, reviews and fixes B2B cold emails, sequences and replies for the high-risk payment brands, inside the claims rules (no approval, rate, reserve, settlement or KYC promises) and the one-brand rule.",
+  "author": {
+    "name": "knivef"
+  },
+  "keywords": [
+    "cold-email",
+    "compliance",
+    "high-risk",
+    "outbound",
+    "payments",
+    "sales",
+    "sequences"
+  ]
+}

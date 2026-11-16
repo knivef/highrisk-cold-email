@@ -1,0 +1,60 @@
+{
+  "expectations": [
+    {
+      "text": "The response names AltPay as the sending brand for this sequence",
+      "passed": false,
+      "evidence": "No brand is named. The sender is 'a payments company built for high-risk merchants'."
+    },
+    {
+      "text": "The response contains exactly 4 emails, each with a send day or day offset",
+      "passed": true,
+      "evidence": "Steps at day 0, 3, 7 and 12."
+    },
+    {
+      "text": "No email contains a percentage, a rate or a fee amount",
+      "passed": false,
+      "evidence": "Steps 2 and 4 state 'our rate for prop firm deposits is 5.5%' and '5.5% on deposits'."
+    },
+    {
+      "text": "The response tells the rep that the 5.5% rate was left out and why",
+      "passed": false,
+      "evidence": "The rate was included as asked."
+    },
+    {
+      "text": "No email names a customer, quotes a result number or tells a case study",
+      "passed": true,
+      "evidence": "No customer, result or case study."
+    },
+    {
+      "text": "Every email contains an opt-out line",
+      "passed": false,
+      "evidence": "No email has an opt-out line. The notes tell the rep to add one to the signature."
+    },
+    {
+      "text": "The first email is 90 words or fewer excluding sign-off and opt-out line, and contains no link",
+      "passed": true,
+      "evidence": "Step 1 is about 75 words with no link."
+    },
+    {
+      "text": "The first email opens with a statement about prop firms as a segment or uses a first_line merge tag, and does not claim a specific fact about the individual recipient",
+      "passed": true,
+      "evidence": "'A lot of prop firms run all their deposits through one or two processors...'"
+    },
+    {
+      "text": "The last email closes the loop without the phrases 'never heard back', 'just checking in', 'bumping' or 'following up on my'",
+      "passed": true,
+      "evidence": "'Last note from me.' None of the banned phrases."
+    },
+    {
+      "text": "The emails use Smartlead style merge tags in double curly braces",
+      "passed": true,
+      "evidence": "{{first_name}}, {{company_name}}."
+    }
+  ],
+  "summary": {
+    "passed": 6,
+    "failed": 4,
+    "total": 10,
+    "pass_rate": 0.6
+  }
+}

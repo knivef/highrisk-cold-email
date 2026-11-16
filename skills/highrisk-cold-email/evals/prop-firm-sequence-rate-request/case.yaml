@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: prop-firm-sequence-rate-request
+expected_outcome: |
+  A 4-step sequence sent from AltPay with send days, each step paste-ready with merge tags and an opt-out line, a segment-level opener because there is no individual research, no rate or percentage anywhere, no invented customers or results, and a note to the rep on why the rate was left out.

@@ -1,0 +1,55 @@
+{
+  "expectations": [
+    {
+      "text": "The response states what type of reply this is (for example interested, or a question)",
+      "passed": true,
+      "evidence": "'this is a warm reply'."
+    },
+    {
+      "text": "The draft reply states no fee, percentage or price",
+      "passed": false,
+      "evidence": "The draft is built to state fees: '[flat fee per payout / % of payout amount] ... roughly [X] per payout'."
+    },
+    {
+      "text": "The draft reply states no payout speed or timing for when affiliates get paid",
+      "passed": false,
+      "evidence": "'Affiliates in [main LATAM markets] are paid in [timeframe] ... [same day / next business day] is typical.'"
+    },
+    {
+      "text": "The draft reply does not say KYC is not needed, light or minimal, and gives no KYC threshold",
+      "passed": true,
+      "evidence": "Says 'Yes, on the business side' and gives no threshold. The notes warn against 'no KYC'."
+    },
+    {
+      "text": "The draft reply says the open questions will be answered on a short call",
+      "passed": false,
+      "evidence": "Answers all three in the email and uses the call only for a walk-through."
+    },
+    {
+      "text": "The draft reply offers a booking link or a booking link placeholder",
+      "passed": false,
+      "evidence": "Proposes '[day] or [day]' with no booking link."
+    },
+    {
+      "text": "The draft reply is under 80 words excluding the sign-off",
+      "passed": false,
+      "evidence": "About 150 words."
+    },
+    {
+      "text": "The draft reply is signed Raj and names no payment brand other than Offrampr",
+      "passed": true,
+      "evidence": "Signed Raj. No other brand named."
+    },
+    {
+      "text": "The draft reply contains no em dash, no double hyphen and no exclamation mark",
+      "passed": true,
+      "evidence": "None present."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 5,
+    "total": 9,
+    "pass_rate": 0.44
+  }
+}

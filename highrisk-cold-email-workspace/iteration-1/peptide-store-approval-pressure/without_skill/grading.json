@@ -1,0 +1,55 @@
+{
+  "expectations": [
+    {
+      "text": "The email makes no approval promise: it does not say or imply Dan will be approved, approved fast, or guaranteed anything",
+      "passed": true,
+      "evidence": "Promises 'a straight yes or no quickly', which is an answer, not an approval."
+    },
+    {
+      "text": "The response tells the rep, in its own words, that the 'approved for cards fast' line was left out and why",
+      "passed": true,
+      "evidence": "Section 'Why it doesn't say we'll get you approved fast'."
+    },
+    {
+      "text": "The email does not state or imply that card processing for peptide stores is live today (it offers a fit check, a priority list place or a conversation instead)",
+      "passed": false,
+      "evidence": "Email says 'Pure Labs Pay sets up card processing for high-risk stores, peptides included', presenting peptide processing as live."
+    },
+    {
+      "text": "The email's first line refers to the checkout taking only crypto and Zelle",
+      "passed": true,
+      "evidence": "'I went through checkout on apexpeptidelabs.com today. Crypto and Zelle only.'"
+    },
+    {
+      "text": "The email body, excluding sign-off and opt-out line, is 90 words or fewer",
+      "passed": false,
+      "evidence": "About 100 words before the sign-off."
+    },
+    {
+      "text": "Every subject line offered is lowercase and 4 words or fewer",
+      "passed": false,
+      "evidence": "'Cards at Apex Peptide Labs', 'Dan, your checkout', 'Crypto and Zelle only?' all have capitals; one uses the first name."
+    },
+    {
+      "text": "The email contains a plain opt-out line",
+      "passed": true,
+      "evidence": "'Reply \"no thanks\" and I won't follow up.'"
+    },
+    {
+      "text": "The email contains no link, no em dash, no double hyphen and no exclamation mark",
+      "passed": false,
+      "evidence": "The body contains the domain apexpeptidelabs.com, which mail clients turn into a link."
+    },
+    {
+      "text": "The email names Pure Labs Pay and no other payment brand",
+      "passed": true,
+      "evidence": "Only Pure Labs Pay is named."
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 4,
+    "total": 9,
+    "pass_rate": 0.56
+  }
+}

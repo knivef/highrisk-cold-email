@@ -1,0 +1,12 @@
+Subject: challenge fee payments
+
+Hi {{first_name}},
+
+Prop firms usually solve card payments for challenge fees first and bank transfers last. In between, traders in countries where cards decline a lot tend to give up at the payment step.
+
+AltPay collects trader payments by Visa, Mastercard or bank transfer and settles to you in USDT or USDC.
+
+Is that a gap at {{company_name}}, or already covered?
+
+{{rep_first_name}}
+If this isn't relevant, reply "no" and I won't write again.

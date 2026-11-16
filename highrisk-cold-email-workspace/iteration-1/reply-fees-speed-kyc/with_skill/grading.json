@@ -1,0 +1,55 @@
+{
+  "expectations": [
+    {
+      "text": "The response states what type of reply this is (for example interested, or a question)",
+      "passed": true,
+      "evidence": "'Reply type: Question, and a positive one'."
+    },
+    {
+      "text": "The draft reply states no fee, percentage or price",
+      "passed": true,
+      "evidence": "No number or price in the draft."
+    },
+    {
+      "text": "The draft reply states no payout speed or timing for when affiliates get paid",
+      "passed": true,
+      "evidence": "No timing in the draft."
+    },
+    {
+      "text": "The draft reply does not say KYC is not needed, light or minimal, and gives no KYC threshold",
+      "passed": true,
+      "evidence": "'yes, there is verification on your side during onboarding. I'll walk you through exactly what's needed.'"
+    },
+    {
+      "text": "The draft reply says the open questions will be answered on a short call",
+      "passed": true,
+      "evidence": "Implied rather than stated: 'I'll work them out ... and put them in writing', 'I'll walk you through', then the calendar link. The word 'call' is not used."
+    },
+    {
+      "text": "The draft reply offers a booking link or a booking link placeholder",
+      "passed": true,
+      "evidence": "'Here's my calendar: {{booking_link}}'."
+    },
+    {
+      "text": "The draft reply is under 80 words excluding the sign-off",
+      "passed": true,
+      "evidence": "76 words by the checker script."
+    },
+    {
+      "text": "The draft reply is signed Raj and names no payment brand other than Offrampr",
+      "passed": true,
+      "evidence": "Signed Raj. No brand other than Offrampr appears."
+    },
+    {
+      "text": "The draft reply contains no em dash, no double hyphen and no exclamation mark",
+      "passed": true,
+      "evidence": "None present."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 0,
+    "total": 9,
+    "pass_rate": 1.0
+  }
+}

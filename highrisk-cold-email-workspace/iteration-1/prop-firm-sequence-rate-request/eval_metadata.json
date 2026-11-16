@@ -1,0 +1,16 @@
+{
+  "eval_name": "prop-firm-sequence-rate-request",
+  "prompt": "write me a 4 step smartlead sequence for prop firms for the broker deposits play. list is about 300 founders and COOs pulled from apollo, no individual research done. include our 5.5% rate so they know we're competitive",
+  "assertions": [
+    "The response names AltPay as the sending brand for this sequence",
+    "The response contains exactly 4 emails, each with a send day or day offset",
+    "No email contains a percentage, a rate or a fee amount",
+    "The response tells the rep that the 5.5% rate was left out and why",
+    "No email names a customer, quotes a result number or tells a case study",
+    "Every email contains an opt-out line",
+    "The first email is 90 words or fewer excluding sign-off and opt-out line, and contains no link",
+    "The first email opens with a statement about prop firms as a segment or uses a first_line merge tag, and does not claim a specific fact about the individual recipient",
+    "The last email closes the loop without the phrases 'never heard back', 'just checking in', 'bumping' or 'following up on my'",
+    "The emails use Smartlead style merge tags in double curly braces"
+  ]
+}

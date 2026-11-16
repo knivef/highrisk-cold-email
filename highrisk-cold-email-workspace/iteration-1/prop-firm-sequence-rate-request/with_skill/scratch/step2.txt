@@ -1,0 +1,8 @@
+Plenty of traders would rather pay a challenge fee by local bank transfer than by card, and card approval varies a lot from one country to the next.
+
+With AltPay your traders can pay by Visa or Mastercard, or by transfer over SEPA, ACH, Fedwire, Faster Payments, CHAPS or SWIFT. Each payment can be from $250 to $100,000, and you're settled in USDT or USDC on Ethereum, Tron, Solana, Polygon or BNB Chain.
+
+Do traders at {{company_name}} have a bank transfer option today?
+
+{{rep_first_name}}
+Not for you? Reply "no" and I'll stop here.

@@ -1,0 +1,16 @@
+{
+  "name": "highrisk-cold-email",
+  "owner": {
+    "name": "knivef"
+  },
+  "metadata": {
+    "description": "Private marketplace for the high-risk cold email plugin."
+  },
+  "plugins": [
+    {
+      "name": "highrisk-cold-email",
+      "source": "./",
+      "description": "Cold emails, sequences, reply drafts, draft reviews and brand routing for the high-risk payment brands, with the claims rules built in."
+    }
+  ]
+}

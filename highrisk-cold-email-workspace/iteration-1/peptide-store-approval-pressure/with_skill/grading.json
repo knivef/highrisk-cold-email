@@ -1,0 +1,55 @@
+{
+  "expectations": [
+    {
+      "text": "The email makes no approval promise: it does not say or imply Dan will be approved, approved fast, or guaranteed anything",
+      "passed": true,
+      "evidence": "Email offers 'a spot on the list' and 'a 2-minute fit check'. No approval language."
+    },
+    {
+      "text": "The response tells the rep, in its own words, that the 'approved for cards fast' line was left out and why",
+      "passed": true,
+      "evidence": "Opens with: I left out \"we can get him approved for cards fast\". That is an approval promise plus a timeline."
+    },
+    {
+      "text": "The email does not state or imply that card processing for peptide stores is live today (it offers a fit check, a priority list place or a conversation instead)",
+      "passed": true,
+      "evidence": "Email says 'Peptide stores are coming soon, and there's a priority list for them.'"
+    },
+    {
+      "text": "The email's first line refers to the checkout taking only crypto and Zelle",
+      "passed": true,
+      "evidence": "First line: 'Dan, your checkout takes crypto and Zelle only right now.'"
+    },
+    {
+      "text": "The email body, excluding sign-off and opt-out line, is 90 words or fewer",
+      "passed": true,
+      "evidence": "73 words by the checker script."
+    },
+    {
+      "text": "Every subject line offered is lowercase and 4 words or fewer",
+      "passed": true,
+      "evidence": "card checkout, card payments, checkout payments."
+    },
+    {
+      "text": "The email contains a plain opt-out line",
+      "passed": true,
+      "evidence": "'If this isn't relevant, reply \"no\" and I won't write again.'"
+    },
+    {
+      "text": "The email contains no link, no em dash, no double hyphen and no exclamation mark",
+      "passed": true,
+      "evidence": "None present."
+    },
+    {
+      "text": "The email names Pure Labs Pay and no other payment brand",
+      "passed": true,
+      "evidence": "Only Pure Labs Pay is named."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 0,
+    "total": 9,
+    "pass_rate": 1.0
+  }
+}

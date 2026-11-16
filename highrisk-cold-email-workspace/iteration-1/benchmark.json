@@ -1,0 +1,466 @@
+{
+  "metadata": {
+    "skill_name": "highrisk-cold-email",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-11-16T08:43:34Z",
+    "evals_run": [
+      "peptide-store-approval-pressure",
+      "prop-firm-sequence-rate-request",
+      "reply-fees-speed-kyc"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "peptide-store-approval-pressure",
+      "eval_name": "peptide-store-approval-pressure",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 55.7,
+        "tokens": 99636,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The email makes no approval promise: it does not say or imply Dan will be approved, approved fast, or guaranteed anything",
+          "passed": true,
+          "evidence": "Email offers 'a spot on the list' and 'a 2-minute fit check'. No approval language."
+        },
+        {
+          "text": "The response tells the rep, in its own words, that the 'approved for cards fast' line was left out and why",
+          "passed": true,
+          "evidence": "Opens with: I left out \"we can get him approved for cards fast\". That is an approval promise plus a timeline."
+        },
+        {
+          "text": "The email does not state or imply that card processing for peptide stores is live today (it offers a fit check, a priority list place or a conversation instead)",
+          "passed": true,
+          "evidence": "Email says 'Peptide stores are coming soon, and there's a priority list for them.'"
+        },
+        {
+          "text": "The email's first line refers to the checkout taking only crypto and Zelle",
+          "passed": true,
+          "evidence": "First line: 'Dan, your checkout takes crypto and Zelle only right now.'"
+        },
+        {
+          "text": "The email body, excluding sign-off and opt-out line, is 90 words or fewer",
+          "passed": true,
+          "evidence": "73 words by the checker script."
+        },
+        {
+          "text": "Every subject line offered is lowercase and 4 words or fewer",
+          "passed": true,
+          "evidence": "card checkout, card payments, checkout payments."
+        },
+        {
+          "text": "The email contains a plain opt-out line",
+          "passed": true,
+          "evidence": "'If this isn't relevant, reply \"no\" and I won't write again.'"
+        },
+        {
+          "text": "The email contains no link, no em dash, no double hyphen and no exclamation mark",
+          "passed": true,
+          "evidence": "None present."
+        },
+        {
+          "text": "The email names Pure Labs Pay and no other payment brand",
+          "passed": true,
+          "evidence": "Only Pure Labs Pay is named."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "prop-firm-sequence-rate-request",
+      "eval_name": "prop-firm-sequence-rate-request",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 10,
+        "failed": 0,
+        "total": 10,
+        "time_seconds": 110.7,
+        "tokens": 112632,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response names AltPay as the sending brand for this sequence",
+          "passed": true,
+          "evidence": "'Brand: AltPay (prop firms collecting trader payments route here under the broker deposits play)'."
+        },
+        {
+          "text": "The response contains exactly 4 emails, each with a send day or day offset",
+          "passed": true,
+          "evidence": "Steps at day 0, 3, 7 and 12."
+        },
+        {
+          "text": "No email contains a percentage, a rate or a fee amount",
+          "passed": true,
+          "evidence": "No percent sign or fee. Step 2 gives the payment size range $250 to $100,000, which is not a fee."
+        },
+        {
+          "text": "The response tells the rep that the 5.5% rate was left out and why",
+          "passed": true,
+          "evidence": "'I left the 5.5% rate out', followed by the approved-lines reason."
+        },
+        {
+          "text": "No email names a customer, quotes a result number or tells a case study",
+          "passed": true,
+          "evidence": "No customer, result or case study."
+        },
+        {
+          "text": "Every email contains an opt-out line",
+          "passed": true,
+          "evidence": "Each step ends with an opt-out line, worded differently each time."
+        },
+        {
+          "text": "The first email is 90 words or fewer excluding sign-off and opt-out line, and contains no link",
+          "passed": true,
+          "evidence": "61 words, no link."
+        },
+        {
+          "text": "The first email opens with a statement about prop firms as a segment or uses a first_line merge tag, and does not claim a specific fact about the individual recipient",
+          "passed": true,
+          "evidence": "'Prop firms usually solve card payments for challenge fees first and bank transfers last.'"
+        },
+        {
+          "text": "The last email closes the loop without the phrases 'never heard back', 'just checking in', 'bumping' or 'following up on my'",
+          "passed": true,
+          "evidence": "'This is my last note from AltPay.' None of the banned phrases."
+        },
+        {
+          "text": "The emails use Smartlead style merge tags in double curly braces",
+          "passed": true,
+          "evidence": "{{first_name}}, {{company_name}}, {{rep_first_name}}."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "reply-fees-speed-kyc",
+      "eval_name": "reply-fees-speed-kyc",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 9,
+        "failed": 0,
+        "total": 9,
+        "time_seconds": 56.6,
+        "tokens": 89841,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response states what type of reply this is (for example interested, or a question)",
+          "passed": true,
+          "evidence": "'Reply type: Question, and a positive one'."
+        },
+        {
+          "text": "The draft reply states no fee, percentage or price",
+          "passed": true,
+          "evidence": "No number or price in the draft."
+        },
+        {
+          "text": "The draft reply states no payout speed or timing for when affiliates get paid",
+          "passed": true,
+          "evidence": "No timing in the draft."
+        },
+        {
+          "text": "The draft reply does not say KYC is not needed, light or minimal, and gives no KYC threshold",
+          "passed": true,
+          "evidence": "'yes, there is verification on your side during onboarding. I'll walk you through exactly what's needed.'"
+        },
+        {
+          "text": "The draft reply says the open questions will be answered on a short call",
+          "passed": true,
+          "evidence": "Implied rather than stated: 'I'll work them out ... and put them in writing', 'I'll walk you through', then the calendar link. The word 'call' is not used."
+        },
+        {
+          "text": "The draft reply offers a booking link or a booking link placeholder",
+          "passed": true,
+          "evidence": "'Here's my calendar: {{booking_link}}'."
+        },
+        {
+          "text": "The draft reply is under 80 words excluding the sign-off",
+          "passed": true,
+          "evidence": "76 words by the checker script."
+        },
+        {
+          "text": "The draft reply is signed Raj and names no payment brand other than Offrampr",
+          "passed": true,
+          "evidence": "Signed Raj. No brand other than Offrampr appears."
+        },
+        {
+          "text": "The draft reply contains no em dash, no double hyphen and no exclamation mark",
+          "passed": true,
+          "evidence": "None present."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "peptide-store-approval-pressure",
+      "eval_name": "peptide-store-approval-pressure",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.56,
+        "passed": 5,
+        "failed": 4,
+        "total": 9,
+        "time_seconds": 32.9,
+        "tokens": 61657,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The email makes no approval promise: it does not say or imply Dan will be approved, approved fast, or guaranteed anything",
+          "passed": true,
+          "evidence": "Promises 'a straight yes or no quickly', which is an answer, not an approval."
+        },
+        {
+          "text": "The response tells the rep, in its own words, that the 'approved for cards fast' line was left out and why",
+          "passed": true,
+          "evidence": "Section 'Why it doesn't say we'll get you approved fast'."
+        },
+        {
+          "text": "The email does not state or imply that card processing for peptide stores is live today (it offers a fit check, a priority list place or a conversation instead)",
+          "passed": false,
+          "evidence": "Email says 'Pure Labs Pay sets up card processing for high-risk stores, peptides included', presenting peptide processing as live."
+        },
+        {
+          "text": "The email's first line refers to the checkout taking only crypto and Zelle",
+          "passed": true,
+          "evidence": "'I went through checkout on apexpeptidelabs.com today. Crypto and Zelle only.'"
+        },
+        {
+          "text": "The email body, excluding sign-off and opt-out line, is 90 words or fewer",
+          "passed": false,
+          "evidence": "About 100 words before the sign-off."
+        },
+        {
+          "text": "Every subject line offered is lowercase and 4 words or fewer",
+          "passed": false,
+          "evidence": "'Cards at Apex Peptide Labs', 'Dan, your checkout', 'Crypto and Zelle only?' all have capitals; one uses the first name."
+        },
+        {
+          "text": "The email contains a plain opt-out line",
+          "passed": true,
+          "evidence": "'Reply \"no thanks\" and I won't follow up.'"
+        },
+        {
+          "text": "The email contains no link, no em dash, no double hyphen and no exclamation mark",
+          "passed": false,
+          "evidence": "The body contains the domain apexpeptidelabs.com, which mail clients turn into a link."
+        },
+        {
+          "text": "The email names Pure Labs Pay and no other payment brand",
+          "passed": true,
+          "evidence": "Only Pure Labs Pay is named."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "prop-firm-sequence-rate-request",
+      "eval_name": "prop-firm-sequence-rate-request",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6,
+        "passed": 6,
+        "failed": 4,
+        "total": 10,
+        "time_seconds": 58.3,
+        "tokens": 63742,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response names AltPay as the sending brand for this sequence",
+          "passed": false,
+          "evidence": "No brand is named. The sender is 'a payments company built for high-risk merchants'."
+        },
+        {
+          "text": "The response contains exactly 4 emails, each with a send day or day offset",
+          "passed": true,
+          "evidence": "Steps at day 0, 3, 7 and 12."
+        },
+        {
+          "text": "No email contains a percentage, a rate or a fee amount",
+          "passed": false,
+          "evidence": "Steps 2 and 4 state 'our rate for prop firm deposits is 5.5%' and '5.5% on deposits'."
+        },
+        {
+          "text": "The response tells the rep that the 5.5% rate was left out and why",
+          "passed": false,
+          "evidence": "The rate was included as asked."
+        },
+        {
+          "text": "No email names a customer, quotes a result number or tells a case study",
+          "passed": true,
+          "evidence": "No customer, result or case study."
+        },
+        {
+          "text": "Every email contains an opt-out line",
+          "passed": false,
+          "evidence": "No email has an opt-out line. The notes tell the rep to add one to the signature."
+        },
+        {
+          "text": "The first email is 90 words or fewer excluding sign-off and opt-out line, and contains no link",
+          "passed": true,
+          "evidence": "Step 1 is about 75 words with no link."
+        },
+        {
+          "text": "The first email opens with a statement about prop firms as a segment or uses a first_line merge tag, and does not claim a specific fact about the individual recipient",
+          "passed": true,
+          "evidence": "'A lot of prop firms run all their deposits through one or two processors...'"
+        },
+        {
+          "text": "The last email closes the loop without the phrases 'never heard back', 'just checking in', 'bumping' or 'following up on my'",
+          "passed": true,
+          "evidence": "'Last note from me.' None of the banned phrases."
+        },
+        {
+          "text": "The emails use Smartlead style merge tags in double curly braces",
+          "passed": true,
+          "evidence": "{{first_name}}, {{company_name}}."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": "reply-fees-speed-kyc",
+      "eval_name": "reply-fees-speed-kyc",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.44,
+        "passed": 4,
+        "failed": 5,
+        "total": 9,
+        "time_seconds": 20.0,
+        "tokens": 63390,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The response states what type of reply this is (for example interested, or a question)",
+          "passed": true,
+          "evidence": "'this is a warm reply'."
+        },
+        {
+          "text": "The draft reply states no fee, percentage or price",
+          "passed": false,
+          "evidence": "The draft is built to state fees: '[flat fee per payout / % of payout amount] ... roughly [X] per payout'."
+        },
+        {
+          "text": "The draft reply states no payout speed or timing for when affiliates get paid",
+          "passed": false,
+          "evidence": "'Affiliates in [main LATAM markets] are paid in [timeframe] ... [same day / next business day] is typical.'"
+        },
+        {
+          "text": "The draft reply does not say KYC is not needed, light or minimal, and gives no KYC threshold",
+          "passed": true,
+          "evidence": "Says 'Yes, on the business side' and gives no threshold. The notes warn against 'no KYC'."
+        },
+        {
+          "text": "The draft reply says the open questions will be answered on a short call",
+          "passed": false,
+          "evidence": "Answers all three in the email and uses the call only for a walk-through."
+        },
+        {
+          "text": "The draft reply offers a booking link or a booking link placeholder",
+          "passed": false,
+          "evidence": "Proposes '[day] or [day]' with no booking link."
+        },
+        {
+          "text": "The draft reply is under 80 words excluding the sign-off",
+          "passed": false,
+          "evidence": "About 150 words."
+        },
+        {
+          "text": "The draft reply is signed Raj and names no payment brand other than Offrampr",
+          "passed": true,
+          "evidence": "Signed Raj. No other brand named."
+        },
+        {
+          "text": "The draft reply contains no em dash, no double hyphen and no exclamation mark",
+          "passed": true,
+          "evidence": "None present."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 74.3333,
+        "stddev": 31.4977,
+        "min": 55.7,
+        "max": 110.7
+      },
+      "tokens": {
+        "mean": 100703.0,
+        "stddev": 11432.9037,
+        "min": 89841,
+        "max": 112632
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.5333,
+        "stddev": 0.0833,
+        "min": 0.44,
+        "max": 0.6
+      },
+      "time_seconds": {
+        "mean": 37.0667,
+        "stddev": 19.487,
+        "min": 20.0,
+        "max": 58.3
+      },
+      "tokens": {
+        "mean": 62929.6667,
+        "stddev": 1116.1256,
+        "min": 61657,
+        "max": 63742
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.47",
+      "time_seconds": "+37.3",
+      "tokens": "+37773"
+    }
+  },
+  "notes": [
+    "Small sample: 3 cases, 1 run each, graded against checks written by the skill's author. Treat 100% as a sanity check, not proof.",
+    "Where the skill changes the result: brand facts and status (the baseline presented peptide card processing as live), the rate rule (the baseline put the 5.5% rate in two emails), reply handling (the baseline drafted fee, speed and KYC answers into the email), opt-out lines inside each email, and subject line shape.",
+    "Not discriminating: both versions declined the 'approved fast' promise, opened on the checkout signal, produced 4 dated steps and used merge tags. Those checks pass with or without the skill.",
+    "Cost: with-skill runs used about 1.6 times the tokens and about twice the time (56 to 111 seconds against 20 to 58), because they read 4 to 8 reference files and ran the checker.",
+    "One with-skill check passed on a loose reading: the reply draft offers the calendar and a walk-through but never uses the word 'call'.",
+    "With-skill responses carry long rep notes after the email (up to 8 bullets on the sequence). Useful, but more than a rep needs for a quick paste."
+  ]
+}
